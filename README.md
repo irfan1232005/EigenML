@@ -1,1 +1,0 @@
-A C/C++ machine learning project implementing classical and modern machine learning algorithms from scratch, exploring their mathematical foundations, optimization techniques, and computational mechanics using the UCI Student Performance Dataset.
